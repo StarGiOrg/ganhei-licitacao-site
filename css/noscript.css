@@ -1,0 +1,6 @@
+#track,#stage{height:auto}#stage{position:static;overflow:visible}
+#world{position:static;perspective:none;padding-top:var(--nav)}
+#prism,.scr{position:static;transform:none!important}#tabs,.scr:before{display:none}
+.scr>picture>img{position:static;height:44vh;transform:none}
+.txt{position:static;width:auto;transform:none;padding:30px 22px 60px}.rv{opacity:1;transform:none}
+.rv{opacity:1!important;transform:none!important}#faq details{display:block!important}.more{display:none}
